@@ -1,0 +1,20 @@
+services:
+  noesis-voice:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "7860:7860"
+    environment:
+      NOESIS_MODE: ${NOESIS_MODE:-multi}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434/v1}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2:3b}
+      OLLAMA_HEALTHCHECK_TIMEOUT_SECONDS: ${OLLAMA_HEALTHCHECK_TIMEOUT_SECONDS:-3.0}
+      MOONSHINE_MODEL: ${MOONSHINE_MODEL:-tiny-streaming}
+      KOKORO_VOICE: ${KOKORO_VOICE:-af_heart}
+      KOKORO_SPEED: ${KOKORO_SPEED:-1.0}
+      KOKORO_AUDIO_TIMEOUT_SECONDS: ${KOKORO_AUDIO_TIMEOUT_SECONDS:-30}
+      UNAVAILABLE_MESSAGE: ${UNAVAILABLE_MESSAGE:-Noesis needs Ollama running with the configured model. Check the server and reconnect.}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    command: ["python", "bot.py", "-t", "webrtc", "--host", "0.0.0.0", "--port", "7860"]

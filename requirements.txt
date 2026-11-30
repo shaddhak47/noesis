@@ -1,0 +1,2 @@
+pipecat-ai[kokoro,moonshine,ollama,runner,silero,webrtc]==1.17.0
+python-dotenv==1.1.1

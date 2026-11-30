@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101727">
+  <title>Noesis · Discussion Room</title>
+  <link rel="stylesheet" href="./room.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><svg class="mark" aria-hidden="true"><use href="./art.svg#flower"/></svg> Noesis <span class="tagline">Less noise. More thought.</span></div>
+    <div class="top-actions"><span id="connection" class="connection" role="status"><i></i> Offline</span><a href="/client/">Playground</a></div>
+  </header>
+  <main>
+    <div class="room-heading">
+      <div>
+        <p class="oasis">An oasis for intellectual exploration</p>
+        <h1>Discussion Room</h1>
+        <p id="topic">Bring a question worth discussing.</p>
+      </div>
+    </div>
+    <div class="layout">
+      <div class="room-floor">
+        <section class="stage" aria-label="Participants">
+          <div id="cards" class="cards"></div>
+          <canvas id="connections" aria-hidden="true"></canvas>
+        </section>
+        <div class="controls" aria-label="Session controls">
+          <button id="pause" class="secondary pause" type="button" disabled>Pause</button>
+          <div class="voice-controls">
+            <svg class="voice-icon" aria-hidden="true"><use href="./art.svg#mic"/></svg>
+            <button id="join" type="button">Join discussion</button>
+            <button id="mic" type="button" disabled aria-pressed="false">Mute mic</button>
+          </div>
+          <button id="end" class="secondary end" type="button" disabled>End session</button>
+          <p id="feedback" role="status"></p>
+        </div>
+      </div>
+      <aside class="transcript" aria-labelledby="transcript-title">
+        <div class="transcript-header"><h2 id="transcript-title">Transcript</h2><span id="transcript-count"></span></div>
+        <div id="entries" class="entries" role="log" aria-label="Conversation turns">
+          <p class="empty-transcript">Spoken contributions will appear here.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <dialog id="summary" aria-labelledby="summary-title">
+    <div class="summary-header"><h2 id="summary-title">Session summary</h2><form method="dialog"><button class="secondary">Close</button></form></div>
+    <div id="summary-content"></div>
+  </dialog>
+  <audio id="playback" autoplay playsinline></audio>
+</body>
+</html>

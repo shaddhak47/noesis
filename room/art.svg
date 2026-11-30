@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="human" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="48" fill="#372640"/>
+    <path d="M4 70C20 52 29 57 42 75S76 88 95 62M8 28Q39 6 84 32" fill="none" stroke="#d980a3" opacity=".30"/>
+    <circle cx="72" cy="25" r="12" fill="#ed99b8" opacity=".28"/>
+    <path d="M12 96q3-20 26-26h20q25 6 28 26" fill="#b84d83"/>
+    <path d="M30 63q-9-7-8-25c0-13 10-23 26-23s25 9 25 23l-2 27-15-5H39z" fill="#211a32"/>
+    <path d="M42 60h12v14l-6 9-6-9z" fill="#b96e7e"/>
+    <path d="M31 39c0-11 8-17 17-17s17 6 17 17v11c0 10-9 17-17 17s-17-7-17-17z" fill="#e4a1a3"/>
+    <path d="M30 42q-3-22 16-23 15-1 21 16-12 2-20-6-5 9-17 13z" fill="#211a32"/>
+    <path d="M39 47h3m12 0h3m-12 9q3 2 6 0" fill="none" stroke="#4b263c" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M65 59l4 4-4 4-4-4z" fill="#ffd8dd"/>
+  </symbol>
+  <symbol id="mira" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="48" fill="#312952"/>
+    <path d="M6 65Q49 16 90 42M7 72Q47 23 91 48M17 94Q44 56 93 67" fill="none" stroke="#b6a5f0" opacity=".28"/>
+    <circle cx="23" cy="28" r="13" fill="#c6b7f2" opacity=".20"/>
+    <path d="M8 96q8-24 32-27h17q24 4 32 27" fill="#8c78b8"/>
+    <path d="M27 61V39q-1-18 17-23 19-5 28 14l1 33-16-3-15 4z" fill="#24203a"/>
+    <path d="M42 61h12v11l-6 8-6-8z" fill="#b27a86"/>
+    <path d="M32 37q1-13 17-13 15 0 16 13v12q-1 16-16 17-16-1-17-17z" fill="#dbacae"/>
+    <path d="M29 39q0-22 20-21 14 1 19 15-15 5-23-4-5 9-16 10" fill="#24203a"/>
+    <g fill="none" stroke="#514267" stroke-width="1.4"><rect x="34" y="42" width="12" height="8" rx="3"/><rect x="51" y="42" width="12" height="8" rx="3"/><path d="M46 46h5m-7 11q4 3 8 0"/></g>
+    <path d="M13 39h9m-4-4v8" stroke="#f1c5e1" opacity=".65"/>
+  </symbol>
+  <symbol id="dev" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="48" fill="#493343"/>
+    <circle cx="70" cy="32" r="20" fill="#e3a485" opacity=".22"/>
+    <path d="M0 83q26-28 51-10t50-11M0 88q26-28 51-10t50-11" stroke="#f0ba9b" opacity=".25" fill="none"/>
+    <path d="M9 96q5-16 30-26h18q26 8 31 26" fill="#a9666d"/>
+    <path d="M41 60h14v15l-7 6-7-6z" fill="#a86965"/>
+    <path d="M30 39q0-16 18-16t18 16v10q0 16-18 18-18-2-18-18z" fill="#d59479"/>
+    <path d="M29 43q-6-5-3-13-1-8 8-10 4-8 11-4 8-6 14 2 12-1 13 12 3 8-5 14l-4-13q-18 5-29 0z" fill="#2b2133"/>
+    <path d="M31 49q8 13 17 12 12 0 18-13-1 19-18 22-16-2-17-21" fill="#62404b"/>
+    <path d="M38 46h5m11 0h5m-14 12q3 2 6 0" stroke="#553044" fill="none" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M32 75l14 21m18-21L51 96" stroke="#efb0a2" opacity=".65"/>
+  </symbol>
+  <symbol id="leela" viewBox="0 0 96 96">
+    <circle cx="48" cy="48" r="48" fill="#302e57"/>
+    <path d="M1 65q26-21 48-16t49-27M1 74q26-21 48-16t49-27" fill="none" stroke="#cc9ccc" opacity=".28"/>
+    <circle cx="24" cy="33" r="10" fill="#da9bbd" opacity=".26"/>
+    <path d="M11 96q8-24 27-26h20q22 4 28 26" fill="#8664aa"/>
+    <path d="M25 70q-7-10 0-25-2-23 19-27 15-8 26 9l5 19q10 19-9 26l-9-10H39z" fill="#251f3c"/>
+    <path d="M42 61h12v11l-6 9-6-9z" fill="#a66f83"/>
+    <path d="M32 39q1-16 17-16t16 16v11q-2 15-16 16-15-1-17-16z" fill="#cd93a6"/>
+    <path d="M30 42q-5-19 12-23 17-5 25 15-13-1-20-8-4 10-17 16" fill="#251f3c"/>
+    <path d="M39 46h4m11 0h4m-14 11q4 3 8 0" fill="none" stroke="#51304e" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="33" cy="57" r="2.6" fill="#ffd0a4"/><circle cx="64" cy="57" r="2.6" fill="#ffd0a4"/>
+    <path d="M43 80l5 6 5-6" fill="none" stroke="#f1b8da"/>
+  </symbol>
+  <symbol id="mic" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="9" y="3" width="6" height="12" rx="3"/><path d="M6 11v1a6 6 0 0 0 12 0v-1M12 18v3m-3 0h6"/>
+    </g>
+  </symbol>
+  <symbol id="flower" viewBox="0 0 32 32">
+    <path d="M16 13C10 10 9 3 14 3l2 2 2-2c5 0 4 7-2 10zm3 1c2-6 8-8 10-3l-2 2 2 2c0 5-7 5-10-1zm-1 5c6 0 11 5 7 8l-3-1-1 3c-5 2-8-5-3-10zm-4 0c5 5 2 12-3 10l-1-3-3 1c-4-3 1-8 7-8zm-1-5c-3 6-10 6-10 1l2-2-2-2c2-5 8-3 10 3z" fill="currentColor"/><circle cx="16" cy="16" r="2" fill="currentColor"/>
+  </symbol>
+</svg>
